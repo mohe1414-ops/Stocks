@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:25+00:00",
+  "updated": "2026-12-25T20:21+00:00",
   "rows": [
     {
       "s": "AMZN",
@@ -8,8 +8,8 @@
       "rec": "ENTER",
       "rsi": 64,
       "ret6m": 14.2,
-      "stop": 259.82,
-      "tgt": 302.99,
+      "stop": 259.81,
+      "tgt": 303.0,
       "why": [
         "فوق SMA200",
         "اتجاه صاعد",
@@ -23,7 +23,7 @@
         "PEG 0.6"
       ],
       "total": 90,
-      "earn_days": 42
+      "earn_days": 41
     },
     {
       "s": "AAPL",
@@ -46,7 +46,7 @@
         "هامش 28%"
       ],
       "total": 84,
-      "earn_days": 35
+      "earn_days": 34
     },
     {
       "s": "MSFT",
@@ -55,8 +55,8 @@
       "rec": "ENTER",
       "rsi": 50,
       "ret6m": 27.1,
-      "stop": 439.49,
-      "tgt": 520.92,
+      "stop": 439.47,
+      "tgt": 520.94,
       "why": [
         "فوق SMA200",
         "اتجاه صاعد",
@@ -67,10 +67,10 @@
         "نمو أرباح 32%",
         "هامش 41%",
         "P/E 19",
-        "PEG 1.4"
+        "PEG 1.5"
       ],
       "total": 82,
-      "earn_days": 34
+      "earn_days": 33
     },
     {
       "s": "LLY",
@@ -94,7 +94,7 @@
         "PEG 1.2"
       ],
       "total": 82,
-      "earn_days": 41
+      "earn_days": 40
     },
     {
       "s": "V",
@@ -104,7 +104,7 @@
       "rsi": 67,
       "ret6m": 31.4,
       "stop": 432.03,
-      "tgt": 478.17,
+      "tgt": 478.18,
       "why": [
         "فوق SMA200",
         "اتجاه صاعد",
@@ -117,7 +117,7 @@
         "P/E 26"
       ],
       "total": 80,
-      "earn_days": 33
+      "earn_days": 32
     },
     {
       "s": "META",
@@ -137,10 +137,10 @@
         "نمو أرباح 265%",
         "هامش 31%",
         "P/E 21",
-        "PEG 1.5"
+        "PEG 1.6"
       ],
       "total": 79,
-      "earn_days": 34
+      "earn_days": 33
     },
     {
       "s": "A",
@@ -150,7 +150,7 @@
       "rsi": 58,
       "ret6m": 40.0,
       "stop": 176.72,
-      "tgt": 202.6,
+      "tgt": 202.61,
       "why": [
         "فوق SMA200",
         "اتجاه صاعد",
@@ -162,7 +162,7 @@
         "P/E 25"
       ],
       "total": 78,
-      "earn_days": 62
+      "earn_days": 61
     },
     {
       "s": "TXN",
@@ -171,8 +171,8 @@
       "rec": "ENTER",
       "rsi": 54,
       "ret6m": 3.9,
-      "stop": 267.8,
-      "tgt": 345.48,
+      "stop": 267.79,
+      "tgt": 345.49,
       "why": [
         "فوق SMA200",
         "اتجاه صاعد",
@@ -184,7 +184,7 @@
         "P/E 25"
       ],
       "total": 76,
-      "earn_days": 33
+      "earn_days": 32
     },
     {
       "s": "XOM",
@@ -207,7 +207,7 @@
         "PEG 0.3"
       ],
       "total": 76,
-      "earn_days": 36
+      "earn_days": 35
     },
     {
       "s": "COST",
@@ -228,7 +228,7 @@
         "نمو أرباح 26%"
       ],
       "total": 72,
-      "earn_days": 70
+      "earn_days": 69
     },
     {
       "s": "AVGO",
@@ -249,7 +249,7 @@
         "PEG 1.0"
       ],
       "total": 62,
-      "earn_days": 69
+      "earn_days": 68
     },
     {
       "s": "AMD",
@@ -270,7 +270,7 @@
         "P/E 27"
       ],
       "total": 59,
-      "earn_days": 40
+      "earn_days": 39
     },
     {
       "s": "NFLX",
@@ -291,7 +291,7 @@
         "PEG 0.7"
       ],
       "total": 54,
-      "earn_days": 28
+      "earn_days": 27
     },
     {
       "s": "JPM",
@@ -312,7 +312,7 @@
         "PEG 1.5"
       ],
       "total": 52,
-      "earn_days": 21
+      "earn_days": 20
     },
     {
       "s": "TSLA",
@@ -321,8 +321,8 @@
       "rec": "WATCH",
       "rsi": 55,
       "ret6m": -4.4,
-      "stop": 360.83,
-      "tgt": 458.9,
+      "stop": 360.82,
+      "tgt": 458.92,
       "why": [
         "فوق SMA200",
         "اتجاه صاعد",
@@ -331,7 +331,7 @@
         "P/E مرتفع 182"
       ],
       "total": 49,
-      "earn_days": 34
+      "earn_days": 33
     },
     {
       "s": "NVDA",
@@ -352,7 +352,7 @@
         "PEG 0.2"
       ],
       "total": 48,
-      "earn_days": 62
+      "earn_days": 61
     },
     {
       "s": "GOOGL",
@@ -372,7 +372,7 @@
         "PEG 0.5"
       ],
       "total": 48,
-      "earn_days": 41
+      "earn_days": 40
     },
     {
       "s": "CRM",
@@ -393,7 +393,7 @@
         "PEG 0.3"
       ],
       "total": 48,
-      "earn_days": 62
+      "earn_days": 61
     },
     {
       "s": "ORCL",
@@ -412,7 +412,7 @@
         "PEG 1.9"
       ],
       "total": 42,
-      "earn_days": 77
+      "earn_days": 76
     },
     {
       "s": "ETN",
@@ -430,7 +430,7 @@
         "P/E 20"
       ],
       "total": 30,
-      "earn_days": 40
+      "earn_days": 39
     }
   ],
   "skipped": []
